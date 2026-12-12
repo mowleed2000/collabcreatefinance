@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "About",
   description:
-    "Calabrate Financing is a UK credit broker. We introduce business owners to a panel of lenders and funding providers. We do not lend, and we do not publish a panel we have not agreed.",
+    "Collab Create Financing is a UK credit broker. We introduce business owners to a panel of lenders and funding providers. We do not lend, and we do not publish a panel we have not agreed.",
   path: "/about/",
   image: "/images/warehouse.webp",
   imageAlt: "Pallet racking and storage bins inside a warehouse",

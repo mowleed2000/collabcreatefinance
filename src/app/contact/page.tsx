@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 const faqs = [
   {
     q: "Are you a lender?",
-    a: "No. Calabrate Financing is a credit broker. We introduce you to a lender or funding provider on our panel. They decide whether to offer, and any funds come from them.",
+    a: "No. Collab Create Financing is a credit broker. We introduce you to a lender or funding provider on our panel. They decide whether to offer, and any funds come from them.",
   },
   {
     q: "Will contacting you affect my credit file?",
@@ -27,7 +27,7 @@ const faqs = [
 export const metadata = pageMeta({
   title: "Contact",
   description:
-    "Enquire about business finance with Calabrate Financing. Email info@calabrate.com. We are a UK credit broker, not a lender.",
+    "Enquire about business finance with Collab Create Financing. Email info@collabcreatefinancing.com. We are a UK credit broker, not a lender.",
   path: "/contact/",
   image: "/images/office.webp",
   imageAlt: "A quiet office corridor with glass meeting rooms",

@@ -24,7 +24,7 @@ export type Product = {
 };
 
 const broker =
-  "Calabrate Financing is a credit broker, not a lender. We introduce you to a provider on our panel. The provider decides whether to offer, and on what terms. Any funds come from the provider.";
+  "Collab Create Financing is a credit broker, not a lender. We introduce you to a provider on our panel. The provider decides whether to offer, and on what terms. Any funds come from the provider.";
 
 const credit =
   "Asking us to look at a requirement does not itself create a credit agreement. If you choose to apply, the provider may search a credit file. Whether that search is recorded, and who else can see it, depends on that provider. We will tell you what they have told us before a search is made. We cannot promise that every provider on a panel will use a soft search.";
@@ -41,7 +41,7 @@ export const products: Product[] = [
     title: "Business loans",
     group: "Working capital",
     card: "A lump sum for a defined purpose, repaid over an agreed term. The provider lends. We introduce you.",
-    lede: "When the business needs a set amount and can support a regular repayment, a loan is often the clearest shape of finance. Calabrate helps you access business loans from a panel of lenders. We do not lend the money ourselves.",
+    lede: "When the business needs a set amount and can support a regular repayment, a loan is often the clearest shape of finance. Collab Create Financing helps you access business loans from a panel of lenders. We do not lend the money ourselves.",
     image: "maker",
     imageAlt: "An electrician in a hard hat working at a wall-mounted consumer unit",
     what: [
@@ -73,7 +73,7 @@ export const products: Product[] = [
       {
         label: "Amount",
         value:
-          "Indicative only, and subject to the provider. Facilities in this market are often discussed from around £10,000. Many unsecured facilities sit under a few hundred thousand pounds. Secured facilities can be higher. This is not a limit Calabrate offers.",
+          "Indicative only, and subject to the provider. Facilities in this market are often discussed from around £10,000. Many unsecured facilities sit under a few hundred thousand pounds. Secured facilities can be higher. This is not a limit Collab Create Financing offers.",
       },
       {
         label: "Term",
@@ -118,7 +118,7 @@ export const products: Product[] = [
     ],
     faqs: [
       {
-        q: "Does Calabrate lend the money?",
+        q: "Does Collab Create Financing lend the money?",
         a: broker,
       },
       {
@@ -154,7 +154,7 @@ export const products: Product[] = [
       },
     ],
     description:
-      "Calabrate introduces UK businesses to lenders for business loans. We are a credit broker, not a lender. Amounts, terms and price are set by the provider and are subject to status.",
+      "Collab Create Financing introduces UK businesses to lenders for business loans. We are a credit broker, not a lender. Amounts, terms and price are set by the provider and are subject to status.",
     repay: "Fixed schedule, usually monthly",
     usedFor: "A defined cost: stock, tax, a project, working capital",
   },
@@ -163,7 +163,7 @@ export const products: Product[] = [
     title: "Merchant cash advance",
     group: "Working capital",
     card: "An advance against future card takings, repaid as a share of what goes through the machine.",
-    lede: "A merchant cash advance is built for businesses that take card payments. You receive a lump sum and repay it as a percentage of future takings, until an agreed total is met. Calabrate helps you access this from providers on the panel. We do not advance the money ourselves.",
+    lede: "A merchant cash advance is built for businesses that take card payments. You receive a lump sum and repay it as a percentage of future takings, until an agreed total is met. Collab Create Financing helps you access this from providers on the panel. We do not advance the money ourselves.",
     image: "counter",
     imageAlt: "A shopkeeper taking a card payment at a counter",
     what: [
@@ -195,7 +195,7 @@ export const products: Product[] = [
       {
         label: "Amount",
         value:
-          "Indicative only, and subject to the provider. Advances are often discussed from around £5,000, sized against card turnover. Stronger card streams can support larger advances. This is not a figure Calabrate advances.",
+          "Indicative only, and subject to the provider. Advances are often discussed from around £5,000, sized against card turnover. Stronger card streams can support larger advances. This is not a figure Collab Create Financing advances.",
       },
       {
         label: "Term",
@@ -245,7 +245,7 @@ export const products: Product[] = [
         a: "Sometimes it is documented as a loan. Often it is documented as a purchase of future receivables. The difference matters for the terms and for whether a complaint or a regulation applies in the way you might expect. We will tell you which structure the provider uses. We will not call it a loan if it is not one.",
       },
       {
-        q: "Does Calabrate provide the advance?",
+        q: "Does Collab Create Financing provide the advance?",
         a: broker,
       },
       {
@@ -269,7 +269,7 @@ export const products: Product[] = [
       },
     ],
     description:
-      "Calabrate introduces card-taking UK businesses to providers of merchant cash advances. We are a credit broker, not a lender. The split, the factor and the total repayable are set by the provider.",
+      "Collab Create Financing introduces card-taking UK businesses to providers of merchant cash advances. We are a credit broker, not a lender. The split, the factor and the total repayable are set by the provider.",
     repay: "A share of future card takings",
     usedFor: "Working capital where sales run through the card machine",
   },
@@ -278,7 +278,7 @@ export const products: Product[] = [
     title: "Revenue-based finance",
     group: "Working capital",
     card: "Funding repaid from revenue, so the payment flexes when sales do. The provider sets the fee.",
-    lede: "Revenue-based finance is for businesses with takings a provider can see — card sales, online sales, or another reliable revenue feed. You receive a sum and repay a fee from future revenue, often faster when sales are strong and slower when they are not. Calabrate matches you with a provider. We do not fund it ourselves.",
+    lede: "Revenue-based finance is for businesses with takings a provider can see — card sales, online sales, or another reliable revenue feed. You receive a sum and repay a fee from future revenue, often faster when sales are strong and slower when they are not. Collab Create Financing matches you with a provider. We do not fund it ourselves.",
     image: "shop",
     imageAlt: "Customers browsing clothes in an independent shop",
     what: [
@@ -359,7 +359,7 @@ export const products: Product[] = [
         a: "A merchant cash advance is usually repaid from card takings. Revenue-based finance may look at a broader set of sales and is often priced as a fixed fee. Some providers use the names loosely. We will describe the actual collection method, not the brochure title.",
       },
       {
-        q: "Does Calabrate fund this?",
+        q: "Does Collab Create Financing fund this?",
         a: broker,
       },
       {
@@ -383,7 +383,7 @@ export const products: Product[] = [
       },
     ],
     description:
-      "Calabrate introduces UK businesses to providers of revenue-based finance. We are a credit broker, not a lender. The fee and the way it is collected are set by the provider and are subject to status.",
+      "Collab Create Financing introduces UK businesses to providers of revenue-based finance. We are a credit broker, not a lender. The fee and the way it is collected are set by the provider and are subject to status.",
     repay: "From future revenue, often as a fee",
     usedFor: "Working capital where sales can be tracked",
   },
@@ -392,7 +392,7 @@ export const products: Product[] = [
     title: "Invoice finance",
     group: "Working capital",
     card: "Release cash from invoices you have already raised, rather than waiting for the customer to pay.",
-    lede: "Invoice finance lets a business draw against money it is already owed by other businesses. Calabrate introduces you to providers of factoring, invoice discounting and selective facilities. The provider sets the advance and the charges. We do not buy your invoices.",
+    lede: "Invoice finance lets a business draw against money it is already owed by other businesses. Collab Create Financing introduces you to providers of factoring, invoice discounting and selective facilities. The provider sets the advance and the charges. We do not buy your invoices.",
     image: "warehouse",
     imageAlt: "Pallet racking and storage bins inside a warehouse",
     what: [
@@ -495,7 +495,7 @@ export const products: Product[] = [
       { href: "/blog/invoice-finance-explained/", title: "Invoice finance explained" },
     ],
     description:
-      "Calabrate introduces UK businesses to providers of invoice finance, including factoring and discounting. We are a credit broker, not a lender. Prepayment percentages and fees are set by the provider.",
+      "Collab Create Financing introduces UK businesses to providers of invoice finance, including factoring and discounting. We are a credit broker, not a lender. Prepayment percentages and fees are set by the provider.",
     repay: "When your customer pays the invoice",
     usedFor: "Cash tied up in unpaid B2B invoices",
   },
@@ -504,7 +504,7 @@ export const products: Product[] = [
     title: "Asset finance",
     group: "Assets and property",
     card: "Spread the cost of vehicles, machinery and equipment. The asset is usually the security.",
-    lede: "Asset finance funds a specific thing the business needs: a van, a machine, a fit-out, technology. You use it while you pay for it. At the end you may own it, or you may hand it back, depending on the agreement. Calabrate introduces you to asset finance providers. We do not buy the asset for you.",
+    lede: "Asset finance funds a specific thing the business needs: a van, a machine, a fit-out, technology. You use it while you pay for it. At the end you may own it, or you may hand it back, depending on the agreement. Collab Create Financing introduces you to asset finance providers. We do not buy the asset for you.",
     image: "welding",
     imageAlt: "A person welding metal in a workshop, with sparks",
     what: [
@@ -609,7 +609,7 @@ export const products: Product[] = [
       },
     ],
     description:
-      "Calabrate introduces UK businesses to asset finance providers for vehicles, machinery and equipment. We are a credit broker, not a lender. Structure, term and price are set by the provider.",
+      "Collab Create Financing introduces UK businesses to asset finance providers for vehicles, machinery and equipment. We are a credit broker, not a lender. Structure, term and price are set by the provider.",
     repay: "Instalments linked to the asset",
     usedFor: "Vehicles, machinery, equipment and similar assets",
   },
@@ -618,7 +618,7 @@ export const products: Product[] = [
     title: "Commercial mortgages",
     group: "Assets and property",
     card: "Longer-term finance for business premises, from a lender, secured on the property.",
-    lede: "A commercial mortgage is for buying, refinancing or raising money against business premises. It is slower than an unsecured loan because a valuer and solicitors are involved, and it is secured on the property. Calabrate introduces you to lenders who consider this. We are not a mortgage lender.",
+    lede: "A commercial mortgage is for buying, refinancing or raising money against business premises. It is slower than an unsecured loan because a valuer and solicitors are involved, and it is secured on the property. Collab Create Financing introduces you to lenders who consider this. We are not a mortgage lender.",
     image: "premises",
     imageAlt: "A dark brick commercial building with large windows, seen from street level",
     what: [
@@ -727,7 +727,7 @@ export const products: Product[] = [
       },
     ],
     description:
-      "Calabrate introduces UK businesses to lenders for commercial mortgages on business premises. We are a credit broker, not a lender. Loan amount, rate and term are set by the lender after valuation.",
+      "Collab Create Financing introduces UK businesses to lenders for commercial mortgages on business premises. We are a credit broker, not a lender. Loan amount, rate and term are set by the lender after valuation.",
     repay: "Over a term of years, secured on the property",
     usedFor: "Buying, refinancing or raising funds against premises",
   },

@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Finance for UK businesses",
   description:
-    "Business loans, merchant cash advances, revenue-based finance, invoice finance, asset finance and commercial mortgages — introduced by Calabrate, provided by a panel of lenders.",
+    "Business loans, merchant cash advances, revenue-based finance, invoice finance, asset finance and commercial mortgages — introduced by Collab Create Financing, provided by a panel of lenders.",
   path: "/products/",
   image: "/images/warehouse.webp",
   imageAlt: "Pallet racking and storage bins inside a warehouse",
@@ -22,7 +22,7 @@ export default function ProductsPage() {
           <p className="eyebrow">The panel</p>
           <h1>Six ways a business can be funded. None of them are us lending.</h1>
           <p className="lede">
-            Calabrate matches the requirement to a type of finance, then introduces a provider who can consider it. The rows below are the shape of each product, not a quote.
+            Collab Create Financing matches the requirement to a type of finance, then introduces a provider who can consider it. The rows below are the shape of each product, not a quote.
           </p>
         </div>
       </header>

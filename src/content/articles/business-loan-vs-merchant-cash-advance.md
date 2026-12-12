@@ -1,6 +1,6 @@
 A business loan and a merchant cash advance can both put a lump sum in the account. After that they behave like different products, because they are. One asks for a fixed repayment whether the month was busy or quiet. The other takes a share of card takings until an agreed total has been collected. Choosing between them is mostly a question about your cash cycle, not about which brochure sounds faster.
 
-Calabrate is a credit broker, not a lender. The comparison below is how these facilities are usually built in the UK market. A provider on a panel sets the actual price, and some merchant cash advances are documented as a purchase of receivables rather than as a loan. Ask which document you are being offered. The name on the website is not the contract.
+Collab Create Financing is a credit broker, not a lender. The comparison below is how these facilities are usually built in the UK market. A provider on a panel sets the actual price, and some merchant cash advances are documented as a purchase of receivables rather than as a loan. Ask which document you are being offered. The name on the website is not the contract.
 
 ## What a business loan is committing you to
 
@@ -38,7 +38,7 @@ Also look at what is already being collected. An existing advance, a loan, and a
 - What happens if card takings halve for six weeks?
 - What searches will you make, and will other lenders be able to see them?
 
-We cannot promise that every provider uses a soft search. Asking Calabrate to look at a requirement is not itself a credit agreement. A search happens if you apply to a provider, on that provider’s terms. We will tell you what they have told us before it is made.
+We cannot promise that every provider uses a soft search. Asking Collab Create Financing to look at a requirement is not itself a credit agreement. A search happens if you apply to a provider, on that provider’s terms. We will tell you what they have told us before it is made.
 
 ## When neither is the right tool
 

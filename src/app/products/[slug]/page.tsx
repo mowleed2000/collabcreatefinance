@@ -85,7 +85,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           </div>
           <div>
             <h2>Typical shape</h2>
-            <p>Indicative of how this kind of finance is usually structured. Not a quote, not a representative example, and not an offer from Calabrate. Every term is set by the provider and is subject to status.</p>
+            <p>Indicative of how this kind of finance is usually structured. Not a quote, not a representative example, and not an offer from Collab Create Financing. Every term is set by the provider and is subject to status.</p>
             <dl className="specs">
               {product.features.map((feature) => (
                 <div key={feature.label}>

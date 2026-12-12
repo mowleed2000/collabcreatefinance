@@ -91,15 +91,15 @@ export function EnquiryForm({
 
     const subject =
       variant === "partner"
-        ? "Partner application from the Calabrate website"
+        ? "Partner application from the Collab Create Financing website"
         : variant === "career"
-          ? `Application from the Calabrate website: ${String(data.get("role") || "role")}`
-          : "Enquiry from the Calabrate website";
+          ? `Application from the Collab Create Financing website: ${String(data.get("role") || "role")}`
+          : "Enquiry from the Collab Create Financing website";
 
     const body = [
       ...lines,
       "",
-      "Sent from calabrate.com. Please reply to the email address above.",
+      "Sent from collabcreatefinancing.com. Please reply to the email address above.",
     ].join("\n");
 
     window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -110,8 +110,8 @@ export function EnquiryForm({
     variant === "partner"
       ? "I understand this is a commission-only introducer application, not a job offer or an employment contract. Commission is paid only on deals that complete and fund, and only on the terms of an agreement I have not yet been sent."
       : variant === "career"
-        ? "I agree to Calabrate contacting me about this application. I understand the pay, the status of the role and the location are not fixed on this page."
-        : "I understand Calabrate Financing is a credit broker, not a lender, and that my details may be passed to a provider on the panel so they can consider funding. I have read the privacy notice.";
+        ? "I agree to Collab Create Financing contacting me about this application. I understand the pay, the status of the role and the location are not fixed on this page."
+        : "I understand Collab Create Financing is a credit broker, not a lender, and that my details may be passed to a provider on the panel so they can consider funding. I have read the privacy notice.";
 
   return (
     <form id={id} aria-labelledby={headingId} onSubmit={onSubmit} noValidate={false}>

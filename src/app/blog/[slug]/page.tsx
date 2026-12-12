@@ -73,7 +73,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <div className="wrap">
           <Blocks blocks={post.blocks} />
           <p className="note" style={{ marginTop: "2rem", maxWidth: "40rem" }}>
-            General information for UK businesses. Not a quote, not advice to take a particular facility, and not an offer of finance. Calabrate Financing is a credit broker, not a lender.
+            General information for UK businesses. Not a quote, not advice to take a particular facility, and not an offer of finance. Collab Create Financing is a credit broker, not a lender.
           </p>
         </div>
       </article>

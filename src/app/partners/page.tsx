@@ -35,7 +35,7 @@ const onboarding = [
 export const metadata = pageMeta({
   title: "Partners",
   description:
-    "Join Calabrate as a commission-only sales partner. Register your own leads, and be paid when a deal completes and funds. Not employment, and not a promise of income.",
+    "Join Collab Create Financing as a commission-only sales partner. Register your own leads, and be paid when a deal completes and funds. Not employment, and not a promise of income.",
   path: "/partners/",
   image: "/images/meeting.webp",
   imageAlt: "People taking notes around a wooden table in a working meeting",
@@ -50,7 +50,7 @@ export default function PartnersPage() {
           <p className="eyebrow">Sales partners</p>
           <h1>Introduce business finance. Be paid when it funds.</h1>
           <p className="lede">
-            Calabrate works with independent introducers on a commission-only basis. You bring the relationship, you register the lead in your name, and you are paid when a deal completes and the provider funds it.
+            Collab Create Financing works with independent introducers on a commission-only basis. You bring the relationship, you register the lead in your name, and you are paid when a deal completes and the provider funds it.
           </p>
           <div className="actions">
             <a className="btn" href="#apply">

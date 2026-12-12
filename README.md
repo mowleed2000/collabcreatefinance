@@ -1,6 +1,6 @@
-# Calabrate Financing
+# Collab Create Financing
 
-Marketing site for Calabrate Financing, a UK commercial finance broker. The firm introduces business owners to a panel of lenders. It does not lend.
+Marketing site for Collab Create Financing, a UK commercial finance broker. The firm introduces business owners to a panel of lenders. It does not lend.
 
 The site is a static Next.js export. UK English. Research for the structure and the visual system is in [RESEARCH.md](RESEARCH.md). Photograph sources are in [IMAGE_CREDITS.md](IMAGE_CREDITS.md).
 
@@ -15,7 +15,7 @@ The static site is written to `out/`. Any static host can serve that folder. `np
 
 ## Before this is published
 
-Do not point calabrate.com at this build until the blanks below are true. They are written in square brackets on the site. The complaints page and the footer say the same thing: this is a financial promotion and needs the right approval, and the regulatory status has to be the real one.
+Do not point collabcreatefinancing.com at this build until the blanks below are true. They are written in square brackets on the site. The complaints page and the footer say the same thing: this is a financial promotion and needs the right approval, and the regulatory status has to be the real one.
 
 Search the repo for `[` to find every blank. The strings live in `src/content/site.ts`.
 
@@ -56,4 +56,4 @@ Search the repo for `[` to find every blank. The strings live in `src/content/si
 - [Regulatory perimeter for property finance — to be confirmed with the firm’s compliance adviser]
 - Social profiles: add links only when the accounts exist. None are linked today.
 
-Enquiry, partner and career forms open an email to info@calabrate.com. They do not store what was typed.
+Enquiry, partner and career forms open an email to info@collabcreatefinancing.com. They do not store what was typed.

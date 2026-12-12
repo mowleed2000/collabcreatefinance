@@ -9,9 +9,9 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Business finance, matched to your business",
-  absoluteTitle: "Calabrate Financing · Business finance, matched to your business",
+  absoluteTitle: "Collab Create Financing · Business finance, matched to your business",
   description:
-    "Calabrate helps UK business owners access funding from a panel of lenders. Loans, merchant cash advances, asset finance, invoice finance and commercial mortgages. We are a credit broker, not a lender.",
+    "Collab Create Financing helps UK business owners access funding from a panel of lenders. Loans, merchant cash advances, asset finance, invoice finance and commercial mortgages. We are a credit broker, not a lender.",
   path: "/",
   image: "/images/cafe.webp",
   imageAlt: "Staff and customers inside an independent café",
@@ -39,7 +39,7 @@ export default function HomePage() {
           <div className="docket" id="enquire">
             <p className="eyebrow">Enquiry</p>
             <h2 id="enquire-title">How much do you need?</h2>
-            <p>A short note is enough. We reply from info@calabrate.com. Nothing is agreed by sending this.</p>
+            <p>A short note is enough. We reply from info@collabcreatefinancing.com. Nothing is agreed by sending this.</p>
             <EnquiryForm variant="quick" headingId="enquire-title" />
           </div>
         </div>
@@ -52,7 +52,7 @@ export default function HomePage() {
           priority
         />
         <figcaption>
-          Cafés, workshops, warehouses and sites — the businesses that ask a broker about funding. These photographs are not pictures of Calabrate clients.
+          Cafés, workshops, warehouses and sites — the businesses that ask a broker about funding. These photographs are not pictures of Collab Create Financing clients.
         </figcaption>
       </figure>
 
@@ -64,7 +64,7 @@ export default function HomePage() {
             <p className="index">01</p>
             <h2>Finance you can ask a panel about</h2>
             <p className="lede">
-              Each facility is provided by a lender or funder, not by Calabrate. Figures you will see on the product pages are indicative and subject to that provider.
+              Each facility is provided by a lender or funder, not by Collab Create Financing. Figures you will see on the product pages are indicative and subject to that provider.
             </p>
           </div>
           <div className="product-grid">

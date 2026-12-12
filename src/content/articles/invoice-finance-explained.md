@@ -1,4 +1,4 @@
-Invoice finance is a way to release cash from invoices you have already raised to other businesses, instead of waiting 30, 60 or 90 days to be paid. It is usually a revolving facility, not a one-off loan. As customers pay, the funding on those invoices clears, and new invoices can be drawn. Calabrate introduces businesses to providers of these facilities. We do not buy the invoices ourselves.
+Invoice finance is a way to release cash from invoices you have already raised to other businesses, instead of waiting 30, 60 or 90 days to be paid. It is usually a revolving facility, not a one-off loan. As customers pay, the funding on those invoices clears, and new invoices can be drawn. Collab Create Financing introduces businesses to providers of these facilities. We do not buy the invoices ourselves.
 
 ## The gap it is built for
 

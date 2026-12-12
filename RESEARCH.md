@@ -1,6 +1,6 @@
 # Research notes
 
-Calabrate Financing is a commercial finance broker. The sites below were read for information architecture, page structure, navigation, calls to action, trust signals and product-page pattern. Nothing was copied: not wording, logos, colours, photography or claims.
+Collab Create Financing is a commercial finance broker. The sites below were read for information architecture, page structure, navigation, calls to action, trust signals and product-page pattern. Nothing was copied: not wording, logos, colours, photography or claims.
 
 Reviewed in December 2026.
 
@@ -22,7 +22,7 @@ Reviewed in December 2026.
 - The hero is a single job (“finance for the moments that matter”) plus a repayment calculator.
 - “What you need” is a short eligibility list, then customer stories, then an FAQ accordion, then a phone number and hours.
 - Borrowed: an eligibility list on every product (“what you will need”), and an FAQ accordion before the final enquiry.
-- Not borrowed: the calculator, the representative APR, the awards strip, and the “applying will not affect your credit score” line. iwoca can say that because iwoca chooses the search. Calabrate cannot say it for every provider on a panel. The enquiry copy says a search, if any, is the provider’s, and that we will describe it before it happens.
+- Not borrowed: the calculator, the representative APR, the awards strip, and the “applying will not affect your credit score” line. iwoca can say that because iwoca chooses the search. Collab Create Financing cannot say it for every provider on a panel. The enquiry copy says a search, if any, is the provider’s, and that we will describe it before it happens.
 
 **Capify** — https://www.capify.co.uk/
 
@@ -35,12 +35,12 @@ Reviewed in December 2026.
 
 - The public site is aimed at platforms embedding finance, not at a business owner walking in off the street. The broker page is a partner proposition: commission, a dashboard, a short application, and partner quotes.
 - Borrowed, for the secondary Partners page only: a clear “how you are paid” section, a system the partner registers into, and a sequence from application to going live.
-- Not borrowed: approval-rate statistics, renewal rates, “go live in seven days”, and named partner testimonials. Calabrate’s partners originate and register their own leads. They are not being offered an embedded API. The page says commission is paid when a registered deal completes and funds, and it leaves the rate, the clawback and the duplicate-lead rule as blanks for the agreement.
+- Not borrowed: approval-rate statistics, renewal rates, “go live in seven days”, and named partner testimonials. Collab Create Financing’s partners originate and register their own leads. They are not being offered an embedded API. The page says commission is paid when a registered deal completes and funds, and it leaves the rate, the clawback and the duplicate-lead rule as blanks for the agreement.
 
 **Liberis** — https://www.liberis.com/
 
 - A partner-first embedded-finance site: numbered reasons, a three-step partner method, and a regulatory footer that states plainly when the product is not a loan and when the firm is not FCA-authorised.
-- Borrowed: numbered steps, and the habit of saying what the product is *not*. Merchant cash advance copy on Calabrate says some advances are purchases of receivables, not loans, and that the contract is the provider’s.
+- Borrowed: numbered steps, and the habit of saying what the product is *not*. Merchant cash advance copy on Collab Create Financing says some advances are purchases of receivables, not loans, and that the contract is the provider’s.
 - Not borrowed: platform logos, “£1bn backed”, and embedded-finance language. That is not this firm’s model.
 
 **Close Brothers** — https://www.closebrothers.com/ and the broker channel https://www.closebrokersolutions.co.uk/s/nacfb
@@ -54,13 +54,13 @@ Reviewed in December 2026.
 
 - Invoice finance is explained through the job (release money already earned) and through sector-tagged stories: wholesale, manufacturing, construction.
 - Borrowed: sector labels on the homepage, each pointing at the facility we would usually start with, and a stories section with sector and solution as the fields.
-- Not borrowed: the funded amounts and the named customers. Calabrate’s story slots are labelled placeholders until there is written consent. Inventing a case study would be a false claim.
+- Not borrowed: the funded amounts and the named customers. Collab Create Financing’s story slots are labelled placeholders until there is written consent. Inventing a case study would be a false claim.
 
 **Nucleus Commercial Finance** — https://nucleuscommercialfinance.com/ (the `www` host returned 404; the live host is without `www`). The types page is https://nucleuscommercialfinance.com/types-of-funding/
 
 - In December 2026 the homepage was mid-rebuild and spoke to brokers, not borrowers: three products, each with an amount band, a term, a price and a broker fee, plus a BDM phone number.
 - Borrowed: a product card that states the shape (amount band, term, how you repay) and then offers a human next step.
-- Not borrowed: any price or broker fee. Nucleus is the lender and can publish its own. Calabrate does not set the price. Publishing one would be a financial promotion the firm cannot stand behind. The homepage is also borrower-first. Partners are a nav item and a lower banner, because the brief’s primary audience is the business owner. Nucleus, on the day it was read, had that the other way round.
+- Not borrowed: any price or broker fee. Nucleus is the lender and can publish its own. Collab Create Financing does not set the price. Publishing one would be a financial promotion the firm cannot stand behind. The homepage is also borrower-first. Partners are a nav item and a lower banner, because the brief’s primary audience is the business owner. Nucleus, on the day it was read, had that the other way round.
 
 ### Brokers (closest to the business model)
 
@@ -77,7 +77,7 @@ These were read because the named list mixes lenders with brokers, and the lende
 
 - Opens with “we are a commercial finance broker, not a lender” and “funding is subject to status”.
 - A path split (property / business), then three steps: consultation, market search, funding secured.
-- Borrowed: the broker sentence in the trust strip under the hero, not buried in the footer only, and a three-to-four step introduction (tell us, we check the fit, we introduce, the provider decides). “Funding secured” was softened: Calabrate does not promise that a provider will say yes.
+- Borrowed: the broker sentence in the trust strip under the hero, not buried in the footer only, and a three-to-four step introduction (tell us, we check the fit, we introduce, the provider decides). “Funding secured” was softened: Collab Create Financing does not promise that a provider will say yes.
 
 **Jolt Funding** — https://joltfunding.co.uk/
 
@@ -96,9 +96,9 @@ These were read because the named list mixes lenders with brokers, and the lende
 
 ## Decisions that follow from that reading
 
-**No repayment calculator and no representative example.** Lender sites can show a monthly repayment because they price one product. A calculator on a broker site would need a rate. Publishing a rate is a financial promotion with its own disclosure rules, and Calabrate does not have a rate to disclose. The hero widget asks for a range and a purpose and opens an email. It does not invent a payment.
+**No repayment calculator and no representative example.** Lender sites can show a monthly repayment because they price one product. A calculator on a broker site would need a rate. Publishing a rate is a financial promotion with its own disclosure rules, and Collab Create Financing does not have a rate to disclose. The hero widget asks for a range and a purpose and opens an email. It does not invent a payment.
 
-**No “soft search” promise.** Funding Circle, iwoca and Capify use it because they run the search. The Calabrate line is narrower and, until the panel says otherwise, accurate: an enquiry to us is not a search; a provider may search if you apply; we will say what they have told us first.
+**No “soft search” promise.** Funding Circle, iwoca and Capify use it because they run the search. The Collab Create Financing line is narrower and, until the panel says otherwise, accurate: an enquiry to us is not a search; a provider may search if you apply; we will say what they have told us first.
 
 **No awards, Trustpilot scores, funded totals or lender names.** Every one of those on the sites above is a fact about that firm. Printing a similar number here would be false. Testimonials are three labelled empty slots. The panel is a blank until the relationships exist.
 
@@ -126,10 +126,10 @@ The wordmark is the same serif, with “Financing” in small tracked capitals, 
 
 Bibby and Funding Circle make SME finance concrete with workplaces and customers, not with abstract dashboards. The brief asked for the same kind of picture — workshops, cafés, warehouses, sites, assets — and asked for handshakes to be rare.
 
-Photographs were downloaded from Unsplash and checked one by one. Rejected after looking: a US tax-form flat lay, a Brazilian-plated truck, a US-navy clothes shop, a Toronto skyline, a Tower Bridge postcard, a domestic kitchen styled as a lifestyle shoot, a glass-tower financial district, and a row of consumer cars. What remains is a café with staff, a card payment, a warehouse, a welder, a building site, a clothes shop, a brick commercial building, an electrician, a meeting (notes, not a handshake), a quiet office, and a handwritten checklist. Captions say these are the kinds of businesses that ask about funding, not Calabrate’s clients.
+Photographs were downloaded from Unsplash and checked one by one. Rejected after looking: a US tax-form flat lay, a Brazilian-plated truck, a US-navy clothes shop, a Toronto skyline, a Tower Bridge postcard, a domestic kitchen styled as a lifestyle shoot, a glass-tower financial district, and a row of consumer cars. What remains is a café with staff, a card payment, a warehouse, a welder, a building site, a clothes shop, a brick commercial building, an electrician, a meeting (notes, not a handshake), a quiet office, and a handwritten checklist. Captions say these are the kinds of businesses that ask about funding, not Collab Create Financing’s clients.
 
 AVIF is shipped only where the file is smaller than the WebP. Responsive sources are 800px and 1600px.
 
 ## Forms
 
-Every lender site ends in an application on their own platform. This site is static. The forms validate in the browser and open an email to info@calabrate.com. The page says so, and leaves a `[FORM_ENDPOINT]` blank for a hosted form later. Nothing is stored on the site. That is why the privacy notice can say there is no analytics cookie, and why that notice is marked as a draft for a lawyer.
+Every lender site ends in an application on their own platform. This site is static. The forms validate in the browser and open an email to info@collabcreatefinancing.com. The page says so, and leaves a `[FORM_ENDPOINT]` blank for a hosted form later. Nothing is stored on the site. That is why the privacy notice can say there is no analytics cookie, and why that notice is marked as a draft for a lawyer.

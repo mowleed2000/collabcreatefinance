@@ -4,7 +4,7 @@ Photographs are real stock images from Unsplash, used under the [Unsplash Licenc
 
 Unsplash blocked automated lookups of photographer names from this environment. Each source URL below is the stable Unsplash photo identifier. Confirm the photographer on that photo’s page if you add an on-page credit.
 
-These pictures show the kinds of businesses the site is about. They are not photographs of Calabrate clients, staff or offices.
+These pictures show the kinds of businesses the site is about. They are not photographs of Collab Create Financing clients, staff or offices.
 
 | File | What it shows | Source |
 | --- | --- | --- |

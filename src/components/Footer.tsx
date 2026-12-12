@@ -9,12 +9,9 @@ export function Footer() {
       <div className="wrap">
         <div className="footer-grid">
           <div className="footer-brand">
-            <Link href="/" className="wordmark" aria-label="Calabrate Financing, home">
+            <Link href="/" className="wordmark" aria-label="Collab Create Financing, home">
               <Mark />
-              <span>
-                <span className="wordmark-name">Calabrate</span>
-                <span className="wordmark-sub">Financing</span>
-              </span>
+              <span className="wordmark-name">Collab Create Financing</span>
             </Link>
             <p>
               A UK credit broker. We help business owners access funding from a panel of lenders and funding providers. We do not lend.
@@ -79,7 +76,7 @@ export function Footer() {
         </div>
         <div className="draft-note">
           <p>
-            <strong>Calabrate Financing is a credit broker, not a lender.</strong> Finance is subject to status. We may receive a commission from lenders. {placeholders.companyNumber} / {placeholders.fca}. {placeholders.financialPromotion}
+            <strong>Collab Create Financing is a credit broker, not a lender.</strong> Finance is subject to status. We may receive a commission from lenders. {placeholders.companyNumber} / {placeholders.fca}. {placeholders.financialPromotion}
           </p>
           <p>
             {placeholders.clientMoney} {placeholders.ico}. This draft website stores nothing you type into a form. Sending an enquiry opens an email to {site.email}. {placeholders.formEndpoint}

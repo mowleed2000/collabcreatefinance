@@ -1,4 +1,4 @@
-Asset finance funds a specific thing the business needs: a van, a machine, a piece of plant, technology, sometimes a fit-out. You use it while you pay for it. Whether you own it at the end depends on the agreement, not on the fact that you have been paying. Calabrate introduces businesses to asset finance providers. We do not supply the asset and we do not lend against it ourselves.
+Asset finance funds a specific thing the business needs: a van, a machine, a piece of plant, technology, sometimes a fit-out. You use it while you pay for it. Whether you own it at the end depends on the agreement, not on the fact that you have been paying. Collab Create Financing introduces businesses to asset finance providers. We do not supply the asset and we do not lend against it ourselves.
 
 ## Why not just pay cash, or take a loan
 

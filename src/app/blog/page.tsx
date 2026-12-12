@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Insights",
   description:
-    "Plain-English guides to business loans, merchant cash advances, invoice finance and asset finance for UK SMEs. Written by Calabrate, a credit broker.",
+    "Plain-English guides to business loans, merchant cash advances, invoice finance and asset finance for UK SMEs. Written by Collab Create Financing, a credit broker.",
   path: "/blog/",
   image: "/images/desk.webp",
   imageAlt: "A hand writing a checklist in a notebook",

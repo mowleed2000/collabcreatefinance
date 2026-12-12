@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Privacy",
   description:
-    "How Calabrate Financing handles personal information sent by email from this website. A draft notice, to be completed before publication.",
+    "How Collab Create Financing handles personal information sent by email from this website. A draft notice, to be completed before publication.",
   path: "/privacy/",
 });
 

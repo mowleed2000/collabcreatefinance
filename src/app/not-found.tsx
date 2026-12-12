@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Page not found",
-  description: "That page is not on the Calabrate website.",
+  description: "That page is not on the Collab Create Financing website.",
   path: "/404/",
 });
 

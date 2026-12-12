@@ -53,12 +53,9 @@ export function Header() {
   return (
     <header className="site-header" id="site-header">
       <div className="wrap header-inner">
-        <Link href="/" className="wordmark" aria-label="Calabrate Financing, home">
+        <Link href="/" className="wordmark" aria-label="Collab Create Financing, home">
           <Mark />
-          <span>
-            <span className="wordmark-name">Calabrate</span>
-            <span className="wordmark-sub">Financing</span>
-          </span>
+          <span className="wordmark-name">Collab Create Financing</span>
         </Link>
         <nav className="nav desktop-nav" aria-label="Primary">
           <button

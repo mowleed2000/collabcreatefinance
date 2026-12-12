@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Careers",
   description:
-    "Roles at Calabrate Financing: commission-only sales partner, appointment setter and account manager. Pay and employment status are confirmed before you decide.",
+    "Roles at Collab Create Financing: commission-only sales partner, appointment setter and account manager. Pay and employment status are confirmed before you decide.",
   path: "/careers/",
   image: "/images/office.webp",
   imageAlt: "A quiet office corridor with glass meeting rooms",
@@ -23,7 +23,7 @@ export default function CareersPage() {
           <p className="eyebrow">The team</p>
           <h1>Work on the cases, not a script.</h1>
           <p className="lede">
-            Calabrate is a commercial finance broker. The work is explaining facilities in plain English and keeping a file that matches the statements. {placeholders.team}
+            Collab Create Financing is a commercial finance broker. The work is explaining facilities in plain English and keeping a file that matches the statements. {placeholders.team}
           </p>
         </div>
       </header>

@@ -1,6 +1,6 @@
 A lender or funder reading a business finance application is trying to answer a plain question: if we provide this money, can the business live with the repayment and still trade? The pitch deck is not where they look first. The bank statements are.
 
-This is general information about how providers in the UK market tend to read a file. It is not a checklist that guarantees an offer. Calabrate is a credit broker, not a lender. Criteria differ between providers, and a decline from one of them is not a verdict on the business.
+This is general information about how providers in the UK market tend to read a file. It is not a checklist that guarantees an offer. Collab Create Financing is a credit broker, not a lender. Criteria differ between providers, and a decline from one of them is not a verdict on the business.
 
 ## Trading history
 

@@ -17,7 +17,7 @@ export function pageMeta(input: {
       title: input.absoluteTitle ?? input.title,
       description: input.description,
       url: input.path,
-      siteName: "Calabrate Financing",
+      siteName: "Collab Create Financing",
       locale: "en_GB",
       type: "website",
       images: [
@@ -25,7 +25,7 @@ export function pageMeta(input: {
           url: image,
           width: 1600,
           height: 1067,
-          alt: input.imageAlt ?? "A UK business of the kind Calabrate introduces to funding providers",
+          alt: input.imageAlt ?? "A UK business of the kind Collab Create Financing introduces to funding providers",
         },
       ],
     },

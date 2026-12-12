@@ -234,8 +234,9 @@ h3 {
 
 .wordmark-name {
   display: block;
-  font-size: 1.55rem;
-  line-height: 1;
+  max-width: 9.2rem;
+  font-size: 1.15rem;
+  line-height: 1.05;
   letter-spacing: -0.03em;
 }
 

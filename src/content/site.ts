@@ -1,11 +1,11 @@
 export const site = {
-  name: "Calabrate Financing",
-  short: "Calabrate",
-  domain: "calabrate.com",
-  url: "https://calabrate.com",
-  email: "info@calabrate.com",
+  name: "Collab Create Financing",
+  short: "Collab Create Financing",
+  domain: "collabcreatefinancing.com",
+  url: "https://collabcreatefinancing.com",
+  email: "info@collabcreatefinancing.com",
   description:
-    "Calabrate Financing is a UK credit broker. We help business owners access funding from a panel of lenders and funding providers.",
+    "Collab Create Financing is a UK credit broker. We help business owners access funding from a panel of lenders and funding providers.",
 };
 
 /** Strings the owner must replace before the site is used publicly. */
@@ -151,7 +151,7 @@ export const roles: Role[] = [
       "A commission-only introducer. You register leads in your name and you are paid when a deal completes and funds.",
     type: "Commission-only. Not employment.",
     paragraphs: [
-      "This is the independent partner route, not a salaried job. You find business owners who have a genuine funding requirement, you register the lead to yourself, and you support a clean fact-find. Calabrate introduces the business to a provider on the panel.",
+      "This is the independent partner route, not a salaried job. You find business owners who have a genuine funding requirement, you register the lead to yourself, and you support a clean fact-find. Collab Create Financing introduces the business to a provider on the panel.",
       "Commission is paid on closed, funded deals, on the terms of an introducer agreement you will be sent before you register anything. There is no salary, no retainer and no promise of a lead supply from us.",
     ],
     youWill: [
@@ -161,7 +161,7 @@ export const roles: Role[] = [
     ],
     youWillNot: [
       "Promise an approval, a rate, or a funding date.",
-      "Describe Calabrate as a lender, or describe yourself as authorised, unless that is separately true and agreed.",
+      "Describe Collab Create Financing as a lender, or describe yourself as authorised, unless that is separately true and agreed.",
       "Issue your own financial promotions. Anything that invites a business to seek finance has to follow the firm’s sign-off.",
     ],
     applyHref: "/partners/#apply",
@@ -178,7 +178,7 @@ export const roles: Role[] = [
       "The script, the hours and the pay are not fixed on this page. They will be in the conversation before you are asked to decide.",
     ],
     youWill: [
-      "Follow the firm’s wording when you describe what Calabrate does.",
+      "Follow the firm’s wording when you describe what Collab Create Financing does.",
       "Record what the person actually said, including when the answer is no.",
       "Hand over a complete note: who they are, what they need, and when they can talk.",
     ],

@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Complaints and regulatory information",
   description:
-    "How to complain to Calabrate Financing, and the regulatory details the firm must complete before this website is published. Calabrate is a credit broker, not a lender.",
+    "How to complain to Collab Create Financing, and the regulatory details the firm must complete before this website is published. Collab Create Financing is a credit broker, not a lender.",
   path: "/complaints/",
 });
 
@@ -20,9 +20,9 @@ export default function ComplaintsPage() {
         <p className="note">
           {placeholders.legalReview} Do not treat the blanks below as a statement that the firm is authorised, or that every complaint can go to the Ombudsman. Publish the accurate status, or do not publish the site.
         </p>
-        <h2>What Calabrate is</h2>
+        <h2>What Collab Create Financing is</h2>
         <p>
-          <strong>Calabrate Financing is a credit broker, not a lender.</strong> We introduce UK businesses to a panel of lenders and funding providers. Finance is subject to status. We may receive a commission from lenders. {placeholders.brokerFee}
+          <strong>Collab Create Financing is a credit broker, not a lender.</strong> We introduce UK businesses to a panel of lenders and funding providers. Finance is subject to status. We may receive a commission from lenders. {placeholders.brokerFee}
         </p>
         <p>
           {placeholders.companyNumber}. {placeholders.address}. {placeholders.fca}
@@ -41,14 +41,14 @@ export default function ComplaintsPage() {
         </p>
         <h2>The Financial Ombudsman Service</h2>
         <p>
-          {placeholders.ombudsman} Whether a complaint about Calabrate can be considered by the Financial Ombudsman Service depends on the firm’s regulatory status, which is not yet stated on this website. Do not add the Ombudsman’s details as if they apply until a compliance adviser has confirmed that they do.
+          {placeholders.ombudsman} Whether a complaint about Collab Create Financing can be considered by the Financial Ombudsman Service depends on the firm’s regulatory status, which is not yet stated on this website. Do not add the Ombudsman’s details as if they apply until a compliance adviser has confirmed that they do.
         </p>
         <p>
           The Ombudsman publishes its own contact details at <a href="https://www.financial-ombudsman.org.uk">financial-ombudsman.org.uk</a>. Check those details at the time of publication rather than relying on a number copied onto this page.
         </p>
         <h2>Partners</h2>
         <p>
-          Introducers must follow the firm’s process for financial promotions and for registering leads. A partner must not invent a regulatory status for themselves or for Calabrate. The commercial terms sit in the introducer agreement, described on the <Link href="/partners/">partners page</Link>.
+          Introducers must follow the firm’s process for financial promotions and for registering leads. A partner must not invent a regulatory status for themselves or for Collab Create Financing. The commercial terms sit in the introducer agreement, described on the <Link href="/partners/">partners page</Link>.
         </p>
         <p>
           See also the <Link href="/privacy/">privacy notice</Link>.
