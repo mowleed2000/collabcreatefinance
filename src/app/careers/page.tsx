@@ -2,13 +2,13 @@ import Link from "next/link";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { Photo } from "@/components/Photo";
-import { placeholders, roles, values } from "@/content/site";
+import { roles, values } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Careers",
   description:
-    "Roles at Collab Create Financing: commission-only sales partner, appointment setter and account manager. Pay and employment status are confirmed before you decide.",
+    "Roles at Collab Create Financing: commission-only sales partner, appointment setter and account manager.",
   path: "/careers/",
   image: "/images/office.webp",
   imageAlt: "A quiet office corridor with glass meeting rooms",
@@ -21,9 +21,9 @@ export default function CareersPage() {
         <div className="wrap">
           <Breadcrumb items={[{ href: "/", label: "Home" }, { label: "Careers" }]} />
           <p className="eyebrow">The team</p>
-          <h1>Work on the cases, not a script.</h1>
+          <h1>Work on the cases.</h1>
           <p className="lede">
-            Collab Create Financing is a commercial finance broker. The work is explaining facilities in plain English and keeping a file that matches the statements. {placeholders.team}
+            Collab Create Financing is a commercial finance broker. The work is explaining facilities in plain English and keeping a file that matches the statements.
           </p>
         </div>
       </header>
@@ -46,15 +46,12 @@ export default function CareersPage() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="wrap two">
           <div>
-            <h2>What we will tell you before you decide</h2>
-            <p>Pay, hours, location and whether a role is employment or a contract are not fixed on this page. They will be in the conversation, in writing, before you are asked to join.</p>
-            <p>{placeholders.pay}</p>
-            <p>{placeholders.benefits}</p>
-            <p>{placeholders.location}</p>
+            <h2>What we confirm before you join</h2>
+            <p>Pay, hours, location and whether a role is employment or a contract are set out in writing before you are asked to join.</p>
           </div>
           <div className="note">
             <p>
-              <strong>The sales partner role is not a job.</strong> It is commission-only, paid when a deal funds, and the application lives on the <Link href="/partners/">partners page</Link>. Do not apply for it if you need a salary.
+              <strong>The sales partner route is commission-only.</strong> It is paid when a deal funds. Apply on the <Link href="/partners/">partners page</Link>.
             </p>
           </div>
         </div>
@@ -74,24 +71,12 @@ export default function CareersPage() {
               {role.paragraphs.map((paragraph) => (
                 <p key={paragraph.slice(0, 40)}>{paragraph}</p>
               ))}
-              <div className="two">
-                <div>
-                  <h4 style={{ fontFamily: "inherit" }}>You will</h4>
-                  <ul>
-                    {role.youWill.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h4 style={{ fontFamily: "inherit" }}>You will not</h4>
-                  <ul>
-                    {role.youWillNot.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
+              <h4 style={{ fontFamily: "inherit" }}>The work</h4>
+              <ul>
+                {role.youWill.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
               <p>
                 <Link className="btn" href={role.applyHref}>
                   {role.applyLabel}
@@ -105,11 +90,10 @@ export default function CareersPage() {
         <div className="wrap two">
           <div>
             <p className="eyebrow">Apply</p>
-            <h2 id="career-apply">Apply for an employed or contracted role</h2>
+            <h2 id="career-apply">Apply for a role</h2>
             <p>
-              Use this form for the appointment setter and account manager roles, or to ask about working here. For the commission-only sales partner route, use the <Link href="/partners/#apply">partner application</Link> so the right terms are in front of you.
+              Use this form for the appointment setter and account manager roles, or to ask about working here. For the commission-only sales partner route, use the <Link href="/partners/#apply">partner application</Link>.
             </p>
-            <p>{placeholders.targets}</p>
           </div>
           <div className="docket">
             <EnquiryForm variant="career" headingId="career-apply" />

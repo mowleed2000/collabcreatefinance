@@ -59,11 +59,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <p className="lede">{post.excerpt}</p>
           <p className="byline">
             <span>{author.name}</span>
-            <span>{author.role}</span>
             <time dateTime={post.date}>{post.dateLabel}</time>
             <span>{post.read} minute read</span>
           </p>
-          <p className="form-note">Author profile to be completed before publication.</p>
         </div>
       </header>
       <div className="frame">
@@ -72,9 +70,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <article className="section">
         <div className="wrap">
           <Blocks blocks={post.blocks} />
-          <p className="note" style={{ marginTop: "2rem", maxWidth: "40rem" }}>
-            General information for UK businesses. Not a quote, not advice to take a particular facility, and not an offer of finance. Collab Create Financing is a credit broker, not a lender.
-          </p>
         </div>
       </article>
       {related.length ? (

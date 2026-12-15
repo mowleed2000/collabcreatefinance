@@ -23,7 +23,7 @@ export default function BlogPage() {
           <p className="eyebrow">Notes</p>
           <h1>Read the facility before you compare the price.</h1>
           <p className="lede">
-            These guides explain how the main types of business finance actually work. They are not quotes, and they do not name a rate, because the provider sets the price.
+            These guides explain how the main types of business finance work. The provider sets the price.
           </p>
         </div>
       </header>

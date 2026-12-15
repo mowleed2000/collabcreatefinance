@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { products } from "@/content/products";
-import { placeholders, site } from "@/content/site";
+import { site } from "@/content/site";
 import { Mark } from "@/components/Mark";
 
 export function Footer() {
@@ -13,17 +13,9 @@ export function Footer() {
               <Mark />
               <span className="wordmark-name">Collab Create Financing</span>
             </Link>
-            <p>
-              A UK credit broker. We help business owners access funding from a panel of lenders and funding providers. We do not lend.
-            </p>
+            <p>A UK credit broker. We introduce business owners to a panel of lenders and funding providers.</p>
             <p>
               <a href={`mailto:${site.email}`}>{site.email}</a>
-              <br />
-              {placeholders.phone}
-              <br />
-              {placeholders.address}
-              <br />
-              {placeholders.hours}
             </p>
           </div>
           <div>
@@ -69,21 +61,20 @@ export function Footer() {
                 <Link href="/privacy/">Privacy</Link>
               </li>
               <li>
-                <Link href="/complaints/">Complaints and regulatory</Link>
+                <Link href="/complaints/">Complaints</Link>
               </li>
             </ul>
           </div>
         </div>
-        <div className="draft-note">
+        <div className="legal-note">
           <p>
-            <strong>Collab Create Financing is a credit broker, not a lender.</strong> Finance is subject to status. We may receive a commission from lenders. {placeholders.companyNumber} / {placeholders.fca}. {placeholders.financialPromotion}
-          </p>
-          <p>
-            {placeholders.clientMoney} {placeholders.ico}. This draft website stores nothing you type into a form. Sending an enquiry opens an email to {site.email}. {placeholders.formEndpoint}
+            <strong>Collab Create Financing is a credit broker, not a lender, and works with a panel of lenders.</strong> The lender provides the funds and sets the terms.
           </p>
         </div>
         <div className="footer-base">
-          <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+          <p>
+            © {new Date().getFullYear()} {site.name}. All rights reserved.
+          </p>
           <p>{site.domain}</p>
         </div>
       </div>

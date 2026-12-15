@@ -1,5 +1,3 @@
-import { placeholders } from "@/content/site";
-
 export type PostSummary = {
   slug: string;
   title: string;
@@ -17,8 +15,8 @@ export type PostSummary = {
 export const categories = ["Comparisons", "Applications", "Invoice finance", "Asset finance"];
 
 export const author = {
-  name: placeholders.author,
-  role: placeholders.authorRole,
+  name: "Collab Create Financing",
+  role: "Credit broker",
 };
 
 export const articleMeta: Omit<PostSummary, "dateLabel" | "read">[] = [
@@ -30,7 +28,7 @@ export const articleMeta: Omit<PostSummary, "dateLabel" | "read">[] = [
     category: "Comparisons",
     date: "2026-11-12",
     excerpt:
-      "One is a fixed repayment. The other takes a share of card takings. The cheaper-looking weekly figure is not always the cheaper facility.",
+      "One is a fixed repayment. The other takes a share of card takings. Compare the total, alongside the weekly figure.",
     image: "counter",
     imageAlt: "A shopkeeper taking a card payment at a counter",
     related: ["what-lenders-look-for", "invoice-finance-explained"],
@@ -52,11 +50,11 @@ export const articleMeta: Omit<PostSummary, "dateLabel" | "read">[] = [
     slug: "invoice-finance-explained",
     title: "Invoice finance explained",
     description:
-      "Factoring, confidential discounting and selective facilities — what they fund, what they refuse, and the fees to ask about.",
+      "Factoring, confidential discounting and selective facilities: what they fund, what sits outside the facility, and the fees to ask about.",
     category: "Invoice finance",
     date: "2026-11-28",
     excerpt:
-      "Invoice finance releases cash from money your business customers already owe you. It is a facility, not a one-off loan, and the small print is in the termination clause.",
+      "Invoice finance releases cash from money your business customers already owe you. It revolves with the ledger, and the termination clause sets the exit.",
     image: "warehouse",
     imageAlt: "Pallet racking and storage bins inside a warehouse",
     related: ["what-lenders-look-for", "asset-finance-for-growing-smes"],
@@ -69,7 +67,7 @@ export const articleMeta: Omit<PostSummary, "dateLabel" | "read">[] = [
     category: "Asset finance",
     date: "2026-12-05",
     excerpt:
-      "The useful question is not the monthly figure. It is whether you own the asset at the end, and what a balloon or a return condition really costs.",
+      "Compare ownership at the end, and the cost of a balloon or a return condition, alongside the monthly figure.",
     image: "welding",
     imageAlt: "A person welding metal in a workshop, with sparks",
     related: ["what-lenders-look-for", "business-loan-vs-merchant-cash-advance"],

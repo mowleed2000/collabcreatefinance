@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { placeholders, site } from "@/content/site";
+import { site } from "@/content/site";
 
 const amounts = [
   "Under £25,000",
@@ -10,7 +10,7 @@ const amounts = [
   "£100,000 to £250,000",
   "£250,000 to £1 million",
   "Over £1 million",
-  "Not sure yet",
+  "To discuss",
 ];
 
 const purposes = [
@@ -23,7 +23,7 @@ const purposes = [
   "Something else",
 ];
 
-const structures = ["Limited company", "LLP", "Sole trader", "Partnership", "Not sure yet"];
+const structures = ["Limited company", "LLP", "Sole trader", "Partnership", "To discuss"];
 
 const roles = [
   { id: "appointment-setter", label: "Appointment Setter" },
@@ -108,10 +108,10 @@ export function EnquiryForm({
 
   const consent =
     variant === "partner"
-      ? "I understand this is a commission-only introducer application, not a job offer or an employment contract. Commission is paid only on deals that complete and fund, and only on the terms of an agreement I have not yet been sent."
+      ? "I am applying as a commission-only introducer. Commission is paid when a registered deal completes and funds, on the terms of the introducer agreement."
       : variant === "career"
-        ? "I agree to Collab Create Financing contacting me about this application. I understand the pay, the status of the role and the location are not fixed on this page."
-        : "I understand Collab Create Financing is a credit broker, not a lender, and that my details may be passed to a provider on the panel so they can consider funding. I have read the privacy notice.";
+        ? "I agree to Collab Create Financing contacting me about this application. Pay, status and location are confirmed in writing before I join."
+        : "I agree to Collab Create Financing passing my details to a lender on the panel so they can consider funding. I have read the privacy notice.";
 
   return (
     <form id={id} aria-labelledby={headingId} onSubmit={onSubmit} noValidate={false}>
@@ -217,10 +217,10 @@ export function EnquiryForm({
           </div>
           <div className="field">
             <label htmlFor={`${id}-volume`}>
-              Roughly how many introductions might you register in a typical month?
+              How many introductions do you expect to register in a typical month?
             </label>
             <input id={`${id}-volume`} name="volume" />
-            <p className="form-note">An estimate helps us plan induction. It is not a target, and it is not a promise of earnings.</p>
+            <p className="form-note">A range helps us plan induction.</p>
           </div>
         </>
       ) : null}
@@ -247,11 +247,11 @@ export function EnquiryForm({
       </button>
       {sent ? (
         <p className="form-status" role="status">
-          Your email application should open with this message addressed to {site.email}. If nothing opens, send the same details directly to that address.
+          Your email application opens with this message addressed to {site.email}. If it stays closed, send the same details directly to that address.
         </p>
       ) : null}
       <p className="form-note">
-        This opens an email to {site.email}. The website does not store what you type. Read the <Link href="/privacy/">privacy notice</Link> before you send it. {placeholders.formEndpoint}
+        This opens an email to {site.email}. Read the <Link href="/privacy/">privacy notice</Link> before you send it.
       </p>
     </form>
   );

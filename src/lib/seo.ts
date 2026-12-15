@@ -25,7 +25,7 @@ export function pageMeta(input: {
           url: image,
           width: 1600,
           height: 1067,
-          alt: input.imageAlt ?? "A UK business of the kind Collab Create Financing introduces to funding providers",
+          alt: input.imageAlt ?? "A UK business at work",
         },
       ],
     },

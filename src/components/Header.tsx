@@ -112,7 +112,7 @@ export function Header() {
             </div>
           ))}
           <div className="mega-aside">
-            <p className="mega-label">Not sure</p>
+            <p className="mega-label">Where to start</p>
             <p>Tell us what the money has to do. We will say which shape of finance is worth a conversation.</p>
             <Link href="/products/" onClick={() => setOpen(null)}>
               All finance types

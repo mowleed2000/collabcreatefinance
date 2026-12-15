@@ -20,9 +20,9 @@ export default function ProductsPage() {
         <div className="wrap">
           <Breadcrumb items={[{ href: "/", label: "Home" }, { label: "Finance" }]} />
           <p className="eyebrow">The panel</p>
-          <h1>Six ways a business can be funded. None of them are us lending.</h1>
+          <h1>Six ways a business is funded.</h1>
           <p className="lede">
-            Collab Create Financing matches the requirement to a type of finance, then introduces a provider who can consider it. The rows below are the shape of each product, not a quote.
+            Collab Create Financing matches the requirement to a type of finance, then introduces a provider who can consider it. The lender sets the terms.
           </p>
         </div>
       </header>
@@ -38,7 +38,7 @@ export default function ProductsPage() {
                     <Link href={`/products/${product.slug}/`}>{product.title}</Link>
                   </h3>
                   <p>{product.card}</p>
-                  <p className="meta">Indicative · subject to the provider</p>
+                  <p className="meta">Provided by a lender on our panel</p>
                 </div>
               </article>
             ))}

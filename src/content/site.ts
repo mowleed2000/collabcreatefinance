@@ -5,69 +5,17 @@ export const site = {
   url: "https://collabcreatefinancing.com",
   email: "info@collabcreatefinancing.com",
   description:
-    "Collab Create Financing is a UK credit broker. We help business owners access funding from a panel of lenders and funding providers.",
+    "Collab Create Financing is a UK credit broker. We introduce business owners to a panel of lenders and funding providers.",
 };
-
-/** Strings the owner must replace before the site is used publicly. */
-export const placeholders = {
-  companyNumber: "[Company number]",
-  fca: "[FCA firm reference number or statement of regulatory status — to be completed]",
-  phone: "[Telephone number — to be completed]",
-  address: "[Registered office address — to be completed]",
-  hours: "[Monday to Friday, 09:00–17:30 — confirm before publication]",
-  ico: "[ICO registration number — to be completed]",
-  formEndpoint:
-    "[FORM_ENDPOINT — to be completed if a hosted form replaces the email handover]",
-  crm: "[CRM platform — to be named]",
-  partnerSupport: "[Partner support contact — to be completed]",
-  partnerHours: "[Partner desk hours — to be completed]",
-  commissionTerms:
-    "[Commission rates, payment timing and any clawback — to be set out in the introducer agreement]",
-  trainingPack: "[Training pack — to be completed]",
-  introducerAgreement:
-    "[Introducer agreement — to be issued before any lead is registered]",
-  financialPromotion:
-    "[Financial promotion approval — to be completed before this website is published]",
-  team: "[Team size and office locations — to be completed]",
-  benefits:
-    "[Holiday, pension and other benefits for employed roles — to be completed]",
-  pay: "[Pay for employed roles — to be completed]",
-  author: "[Author name — to be completed]",
-  authorRole: "[Role — to be completed]",
-  lenderPanel:
-    "[Providers on the panel — to be listed only when those relationships are in place]",
-  complaintsTimescale:
-    "[Acknowledgement and final-response timescales — to be completed]",
-  ombudsman:
-    "[Financial Ombudsman Service signposting — add only if it applies to the firm’s regulatory status]",
-  clientMoney:
-    "[Client-money statement — confirm with compliance before publication]",
-  brokerFee:
-    "[Whether a fee is ever charged to the business, and when it would be agreed — to be completed]",
-  privacyBasis: "[Lawful bases for using enquiry data — to be confirmed]",
-  retention: "[How long enquiry records are kept — to be completed]",
-  processors: "[Email host, CRM and other processors — to be listed]",
-  duplicateLead:
-    "[Rule when two partners register the same business — to be completed]",
-  employmentStatus:
-    "[Whether this role is employment or a contract — to be completed]",
-  location: "[Location or hybrid pattern — to be completed]",
-  targets: "[Activity expectations — to be completed]",
-  materials: "[Partner marketing materials and the sign-off process — to be completed]",
-  testimonialQuote: "[Consented client quote — to be added]",
-  testimonialWho: "[Name, role, business and town — to be added]",
-  testimonialFacility: "[Facility arranged, in outline — to be added]",
-  legalReview: "[To be reviewed by the firm’s legal adviser before publication]",
-} as const;
 
 export const howItWorks = [
   {
     title: "Tell us the requirement",
-    body: "How much, what for, and how the business trades. A short enquiry is enough to start. It does not commit you to a facility.",
+    body: "How much, what for, and how the business trades. A short enquiry starts the conversation.",
   },
   {
     title: "We check the fit",
-    body: "We look at which type of finance could suit, and which would not. We may ask for a little more before anyone else sees the enquiry.",
+    body: "We match the requirement to the type of finance that fits the way the business trades, and we gather what a lender will ask for.",
   },
   {
     title: "We introduce a provider",
@@ -75,7 +23,7 @@ export const howItWorks = [
   },
   {
     title: "The provider decides",
-    body: "If they make an offer, they set the terms. Any funds come from the provider. You read the agreement and choose whether to proceed.",
+    body: "The provider sets the terms. The funds come from the provider. You read the agreement and choose whether to proceed.",
   },
 ] as const;
 
@@ -86,27 +34,27 @@ export const whyBroker = [
   },
   {
     title: "One account of the business",
-    body: "You should not have to retell the same story to several lenders. We take the facts once and approach a provider that can consider that kind of facility.",
+    body: "We take the facts once and approach a provider on the panel who can consider that kind of facility.",
   },
   {
     title: "A straight answer on cost",
-    body: "The provider sets the price. Where we are paid a commission by a lender, we say so. If we cannot see a sensible route, we tell you.",
+    body: "The provider sets the price. We set out the amount you receive, the total you repay, and the commission a lender pays us.",
   },
   {
-    title: "You still decide",
-    body: "An introduction is not an obligation. Nothing is signed until you have read the provider’s agreement and chosen to go ahead.",
+    title: "You decide",
+    body: "You read the provider’s agreement and choose whether to go ahead.",
   },
 ] as const;
 
 export const sectors = [
   {
     title: "Hospitality and food",
-    body: "Cafés, restaurants and kitchens, where a large share of takings often runs through the card machine.",
+    body: "Cafés, restaurants and kitchens, where a large share of takings runs through the card machine.",
     href: "/products/merchant-cash-advance/",
   },
   {
     title: "Retail and ecommerce",
-    body: "Shops and online sellers that need stock in before the sales come through.",
+    body: "Shops and online sellers that need goods in before the sales come through.",
     href: "/products/revenue-based-finance/",
   },
   {
@@ -116,7 +64,7 @@ export const sectors = [
   },
   {
     title: "Haulage and fleet",
-    body: "Businesses putting vans, plant or other assets to work without paying the whole cost on day one.",
+    body: "Businesses putting vans, plant and other assets to work while spreading the cost.",
     href: "/products/asset-finance/",
   },
   {
@@ -138,7 +86,6 @@ export type Role = {
   type: string;
   paragraphs: string[];
   youWill: string[];
-  youWillNot: string[];
   applyHref: string;
   applyLabel: string;
 };
@@ -147,22 +94,17 @@ export const roles: Role[] = [
   {
     id: "sales-partner",
     title: "Business Finance Sales Partner",
-    summary:
-      "A commission-only introducer. You register leads in your name and you are paid when a deal completes and funds.",
-    type: "Commission-only. Not employment.",
+    summary: "A commission-only introducer. You register leads in your name and you are paid when a deal completes and funds.",
+    type: "Commission-only introducer",
     paragraphs: [
-      "This is the independent partner route, not a salaried job. You find business owners who have a genuine funding requirement, you register the lead to yourself, and you support a clean fact-find. Collab Create Financing introduces the business to a provider on the panel.",
-      "Commission is paid on closed, funded deals, on the terms of an introducer agreement you will be sent before you register anything. There is no salary, no retainer and no promise of a lead supply from us.",
+      "You find business owners with a genuine funding requirement, register the lead in your name, and support a clean fact-find. Collab Create Financing introduces the business to a provider on the panel.",
+      "Commission is paid on closed, funded deals, on the terms of the introducer agreement. The agreement is in place before you register a lead.",
     ],
     youWill: [
       "Hold a straight first conversation and register the lead before an application goes anywhere.",
-      "Collect the facts a provider will actually ask for, without embellishing them.",
-      "Stay available while the case is in progress and keep the business informed of what you know.",
-    ],
-    youWillNot: [
-      "Promise an approval, a rate, or a funding date.",
-      "Describe Collab Create Financing as a lender, or describe yourself as authorised, unless that is separately true and agreed.",
-      "Issue your own financial promotions. Anything that invites a business to seek finance has to follow the firm’s sign-off.",
+      "Collect the facts a provider asks for, as the business states them.",
+      "Stay available while the case is in progress and keep the business informed.",
+      "Use the firm’s wording for Collab Create Financing, and put every financial promotion through the firm’s sign-off.",
     ],
     applyHref: "/partners/#apply",
     applyLabel: "Apply on the partners page",
@@ -170,21 +112,17 @@ export const roles: Role[] = [
   {
     id: "appointment-setter",
     title: "Appointment Setter",
-    summary:
-      "Book qualified conversations for the people who handle the enquiry. The brief is accuracy, not pressure.",
-    type: `${placeholders.employmentStatus} ${placeholders.pay}`,
+    summary: "Book qualified conversations for the people who handle the enquiry. The brief is an accurate note.",
+    type: "Appointment setter",
     paragraphs: [
-      "You speak to business owners who may need funding, check that the conversation is worth an account manager’s time, and book it. You do not price a facility and you do not tell anyone they are approved.",
-      "The script, the hours and the pay are not fixed on this page. They will be in the conversation before you are asked to decide.",
+      "You speak to business owners who need funding, check that the conversation is worth an account manager’s time, and book it. Pricing and the credit decision stay with the lender.",
+      "The script, the hours and the pay are set out in the conversation, in writing, before you decide.",
     ],
     youWill: [
-      "Follow the firm’s wording when you describe what Collab Create Financing does.",
-      "Record what the person actually said, including when the answer is no.",
+      "Use the firm’s wording when you describe what Collab Create Financing does.",
+      "Record what the person said, including a clear no.",
       "Hand over a complete note: who they are, what they need, and when they can talk.",
-    ],
-    youWillNot: [
-      "Invent a rate, a limit or a timescale to keep someone on the phone.",
-      "Keep calling someone who has asked you to stop.",
+      "Close the conversation when someone asks you to stop.",
     ],
     applyHref: "/careers/?role=appointment-setter#apply",
     applyLabel: "Apply for this role",
@@ -192,21 +130,18 @@ export const roles: Role[] = [
   {
     id: "account-manager",
     title: "Account Manager",
-    summary:
-      "Own the enquiry from the first proper conversation through to an introduction, and say so when a product does not fit.",
-    type: `${placeholders.employmentStatus} ${placeholders.pay} ${placeholders.location}`,
+    summary: "Own the enquiry from the first conversation through to an introduction, and name the product that fits.",
+    type: "Account manager",
     paragraphs: [
-      "You are the person a business owner can actually talk to. You take the requirement, explain the differences between a loan, an advance on takings, invoice finance and asset finance in plain English, and prepare an introduction only where a provider on the panel can consider it.",
-      "The work is judgement and a clean file. It is not a race to submit everything.",
+      "You are the person a business owner talks to. You take the requirement, explain a loan, an advance on takings, invoice finance and asset finance in plain English, and prepare an introduction to a provider on the panel who can consider it.",
+      "The work is judgement and a clean file.",
     ],
     youWill: [
       "Explain, before a search or an application, what the provider has told us they will do.",
       "Keep the file consistent with the bank statements and the story the client told you.",
-      "Tell a client when you cannot see a route, and why.",
-    ],
-    youWillNot: [
-      "Choose a provider because it pays us more, without telling the client how we are paid.",
-      "Pressure someone to sign a personal guarantee they have not read.",
+      "Tell a client which route fits, and why.",
+      "Tell the client how we are paid before you choose a provider.",
+      "Give someone time to read a personal guarantee before they sign it.",
     ],
     applyHref: "/careers/?role=account-manager#apply",
     applyLabel: "Apply for this role",
@@ -216,18 +151,18 @@ export const roles: Role[] = [
 export const values = [
   {
     title: "Plain English",
-    body: "If a facility is expensive in a quiet month, or a guarantee puts a director’s house in the conversation, we say that in ordinary words.",
+    body: "We describe the repayment, a quiet month, and any guarantee in ordinary words.",
   },
   {
-    title: "The business is not a score",
-    body: "A file is someone’s payroll and stock. We treat the facts carefully, and we do not dress them up to force an offer.",
+    title: "The business behind the file",
+    body: "A file is someone’s payroll and goods. We send the provider the facts the statements show.",
   },
   {
-    title: "No is a complete answer",
-    body: "Not every enquiry should become an application. Declining to proceed is part of the job.",
+    title: "A clear recommendation",
+    body: "We introduce a provider when the facility fits the business, and we name a better-fitting product when it does.",
   },
   {
-    title: "The file has to match reality",
-    body: "What we send a provider should be what the statements show. Surprises at underwriting waste everyone’s time.",
+    title: "The file matches the statements",
+    body: "What we send a provider is what the statements show.",
   },
 ] as const;

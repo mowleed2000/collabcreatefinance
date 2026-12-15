@@ -78,14 +78,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="wrap two">
           <div>
-            <h2>When to think twice</h2>
+            <h2>Before you decide</h2>
             {product.caution.map((paragraph) => (
               <p key={paragraph.slice(0, 32)}>{paragraph}</p>
             ))}
           </div>
           <div>
             <h2>Typical shape</h2>
-            <p>Indicative of how this kind of finance is usually structured. Not a quote, not a representative example, and not an offer from Collab Create Financing. Every term is set by the provider and is subject to status.</p>
+            <p>The lender sets every term. This is how the facility is usually built.</p>
             <dl className="specs">
               {product.features.map((feature) => (
                 <div key={feature.label}>
@@ -158,7 +158,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <p className="eyebrow">Enquiry</p>
             <h2 id="product-enquire">Ask about {product.title.toLowerCase()}</h2>
             <p>
-              Tell us the outline. We will say whether this is the right shape, and which provider on the panel can consider it. Sending the form does not create an application.
+              Tell us the outline. We name the provider on the panel who can consider it. An application goes to that lender when you agree.
             </p>
           </div>
           <div className="docket">

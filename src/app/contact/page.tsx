@@ -2,32 +2,31 @@ import Link from "next/link";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { FaqList } from "@/components/FaqList";
-import { placeholders, site } from "@/content/site";
+import { site } from "@/content/site";
 import { pageMeta } from "@/lib/seo";
 
 const faqs = [
   {
-    q: "Are you a lender?",
-    a: "No. Collab Create Financing is a credit broker. We introduce you to a lender or funding provider on our panel. They decide whether to offer, and any funds come from them.",
+    q: "Who lends the money?",
+    a: "A lender or funding provider on our panel. They decide whether to offer, and the funds come from them. Collab Create Financing makes the introduction.",
   },
   {
     q: "Will contacting you affect my credit file?",
-    a: "Sending this enquiry does not create a credit agreement and is not, by itself, a credit search. If you later apply to a provider, they may search. We will tell you what they have told us about that search before it is made. We cannot promise a soft search for every provider.",
+    a: "Sending this enquiry opens a conversation with us. A credit search happens when you apply to a lender, on that lender’s process. We tell you what they have said about the search before it is made.",
   },
   {
-    q: "How soon will you reply?",
-    a: `We aim to reply to enquiries during the hours below. ${placeholders.hours} If your email does not open from the form, write to ${site.email} with the same details.`,
+    q: "How do I reach you?",
+    a: `Email ${site.email}. If the form leaves your email application closed, write to that address with the same details.`,
   },
   {
     q: "Which businesses can enquire?",
-    a: "UK businesses. Tell us how you trade and what the money is for. If we cannot see a provider who will consider it, we will say so.",
+    a: "UK businesses. Tell us how you trade and what the money is for. We name the provider on the panel who can consider it.",
   },
 ];
 
 export const metadata = pageMeta({
   title: "Contact",
-  description:
-    "Enquire about business finance with Collab Create Financing. Email info@collabcreatefinancing.com. We are a UK credit broker, not a lender.",
+  description: "Enquire about business finance with Collab Create Financing. Email info@collabcreatefinancing.com.",
   path: "/contact/",
   image: "/images/office.webp",
   imageAlt: "A quiet office corridor with glass meeting rooms",
@@ -42,7 +41,7 @@ export default function ContactPage() {
           <p className="eyebrow">Enquiry</p>
           <h1>Tell us the requirement.</h1>
           <p className="lede">
-            A business owner with a funding question should start here. Partners should use the <Link href="/partners/#apply">partner application</Link>.
+            A business owner with a funding question starts here. Partners use the <Link href="/partners/#apply">partner application</Link>.
           </p>
         </div>
       </header>
@@ -57,22 +56,7 @@ export default function ContactPage() {
                   <a href={`mailto:${site.email}`}>{site.email}</a>
                 </dd>
               </div>
-              <div>
-                <dt>Telephone</dt>
-                <dd>{placeholders.phone}</dd>
-              </div>
-              <div>
-                <dt>Office</dt>
-                <dd>{placeholders.address}</dd>
-              </div>
-              <div>
-                <dt>Hours</dt>
-                <dd>{placeholders.hours}</dd>
-              </div>
             </dl>
-            <p>
-              {placeholders.companyNumber} / {placeholders.fca}
-            </p>
           </div>
           <div className="docket">
             <h2 id="contact-enquire">Send an enquiry</h2>
